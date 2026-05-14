@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap');
+@import 'tailwindcss';
+
+.vs-header-title {
+  font-family: 'Roboto Slab', serif;
+  font-weight: 700;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+  background: #0e0e0d;
+  color: #e8e6e0;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+@keyframes vs-pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+}
+
+@keyframes vs-bar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.vs-pulse-ring {
+  animation: vs-pulse-ring 1.8s ease-out infinite;
+}
+
+.vs-pulse-ring-light {
+  animation: vs-pulse-ring 1.8s ease-out infinite;
+}
+
+.vs-bar {
+  transform-origin: bottom center;
+  animation: vs-bar 0.9s ease-in-out infinite;
+}
+
+@keyframes vs-sketch-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.vs-sketch-fade {
+  animation: vs-sketch-fade 0.9s ease-out forwards;
+  opacity: 0;
+}
